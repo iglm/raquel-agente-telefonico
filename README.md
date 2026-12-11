@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-hero.svg" alt="Raquel — Agente telefónico — Lucas Mateo Tabares Franco" width="100%"></p>
+
 <div align="center">
 
 # Raquel — Agente telefónico con IA

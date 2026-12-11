@@ -1,0 +1,15 @@
+[Unit]
+Description=Raquel - agente telefonico LiveKit
+After=network.target docker.service
+Wants=docker.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/raquel-agente-telefonico
+EnvironmentFile=/opt/raquel-agente-telefonico/.env
+ExecStart=/opt/raquel-agente-telefonico/venv/bin/python src/agent.py start
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

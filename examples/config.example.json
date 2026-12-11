@@ -1,0 +1,11 @@
+{
+  "owner_name": "Tu Nombre Completo",
+  "agent_name": "Raquel",
+  "country_code": "57",
+  "vip_numbers": ["<NUMERO-VIP>"],
+  "visit_days": ["martes", "miércoles", "jueves", "viernes"],
+  "visit_hours": ["08:00", "16:00"],
+  "llm_model": "openai/gpt-4o-mini",
+  "tts_model": "aura-2-celeste-es",
+  "datos_dir": "./datos"
+}
